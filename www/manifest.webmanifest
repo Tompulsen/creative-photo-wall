@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Creative Photo Wall",
+  "short_name": "留光",
+  "lang": "zh-CN",
+  "description": "一面可以触摸、整理与珍藏的私人照片墙。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#102b28",
+  "theme_color": "#102b28",
+  "orientation": "any",
+  "categories": ["photography", "lifestyle"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

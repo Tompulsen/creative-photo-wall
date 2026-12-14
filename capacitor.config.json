@@ -1,0 +1,8 @@
+{
+  "appId": "com.tompulsen.creativephotowall",
+  "appName": "Creative Photo Wall",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}

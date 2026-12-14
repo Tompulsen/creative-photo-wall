@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+android/.gradle/
+android/.idea/
+android/**/build/
+android/local.properties
+android/.gradle/
+android/app/release/
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
