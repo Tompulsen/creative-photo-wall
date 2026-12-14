@@ -2,6 +2,8 @@
 
 一面以冬日圣诞树为灵感的本地照片墙。照片会以相框卡片围绕树形轮廓排列，支持导入、拖动、查看和备份。页面使用原生 HTML、CSS 与 JavaScript，没有前端框架。
 
+GitHub 仓库：[Tompulsen/creative-photo-wall](https://github.com/Tompulsen/creative-photo-wall)（公开，MIT）。
+
 ## 本地打开
 
 在 Windows 文件资源管理器中双击 `www/index.html`，或在浏览器中打开这个文件。主画面和鼠标、触屏操作可以离线使用。

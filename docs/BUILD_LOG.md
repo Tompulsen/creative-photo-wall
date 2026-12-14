@@ -69,7 +69,7 @@ npm run android:open
 - 配置 Capacitor 7.4.3、`www/` Web 目录、应用 ID `com.tompulsen.creativephotowall` 和 Android 相关脚本。安卓平台构建和真机验证未完成。
 - 添加中文 README、此构建记录和仓库内的 `skills/creative-photo-wall/SKILL.md`。该 skill 文件尚未安装到 `~/.codex/skills`。
 - 生成 npm 锁文件。为处理 npm 审计报告中的高危 `tar` 漏洞，在 `package.json` 加入 `tar` `^8.0.2` override。最终 npm 审计报告为 0 个漏洞。
-- GitHub 仓库尚未创建或推送。只有远程状态得到核验后，才可记录公开发布完成。
+- 于 2026-12-14 创建公开仓库 [Tompulsen/creative-photo-wall](https://github.com/Tompulsen/creative-photo-wall)，默认分支为 `main`。提交 `027aee2` 已推送，远端仓库与分支状态已核验。
 
 ## 隐私和限制
 
@@ -94,4 +94,4 @@ gh repo create creative-photo-wall --public --source=. --remote=origin --push
 gh repo view --web
 ```
 
-只有在 `gh repo view` 确认远程仓库和默认分支后，才记录 GitHub 发布完成。Android 安装包发布、签名密钥和版本标签是后续单独步骤。
+本次使用 GitHub CLI 的设备登录完成 GitHub 认证，并在 `gh repo view` 确认仓库公开、默认分支为 `main`，随后检查远端 `main` 与本地提交一致。Android 安装包、签名密钥和版本标签是后续单独步骤。
